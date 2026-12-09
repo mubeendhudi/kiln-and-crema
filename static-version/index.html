@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiln &amp; Crema | Small-batch roastery and café (concept)</title>
+  <meta name="description" content="Kiln &amp; Crema is a fictional small-batch roastery and café. A concept landing page built as a portfolio project.">
+  <meta name="theme-color" content="#1f1510">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Kiln and Crema, home">Kiln <span aria-hidden="true">&amp;</span><span class="visually-hidden">and</span> Crema</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#roasts">Roasts</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#drinks">Drinks</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow load" style="--d:0">Small-batch roastery &amp; café</p>
+          <h1 id="hero-title" class="load" style="--d:1">Coffee that takes <em>its time.</em></h1>
+          <p class="lede load" style="--d:2">We roast in small lots, rest every bag, and pull each shot as if it were the only one that day. Slow on purpose, and you can taste it.</p>
+          <p class="hero-actions load" style="--d:3">
+            <a class="btn" href="#roasts">Choose your roast</a>
+            <a class="link-arrow" href="#visit">Find the café</a>
+          </p>
+        </div>
+
+        <div class="hero-art load" style="--d:2">
+          <svg viewBox="0 0 400 400" role="img" aria-label="Illustration of a cup of coffee seen from above, with a leaf pattern poured in milk foam">
+            <defs>
+              <radialGradient id="crema" cx="50%" cy="45%" r="55%">
+                <stop offset="0" stop-color="#b8743d"/>
+                <stop offset="0.7" stop-color="#8f5226"/>
+                <stop offset="1" stop-color="#6e3b18"/>
+              </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="190" fill="#d9622b"/>
+            <circle cx="200" cy="200" r="168" fill="#f4ead8"/>
+            <circle cx="200" cy="200" r="168" fill="none" stroke="#1f1510" stroke-opacity=".12" stroke-width="2"/>
+            <circle cx="200" cy="200" r="132" fill="#fffaf0"/>
+            <circle cx="200" cy="200" r="132" fill="none" stroke="#1f1510" stroke-opacity=".18" stroke-width="2"/>
+            <circle cx="200" cy="200" r="112" fill="url(#crema)"/>
+            <g fill="#f8eedb">
+              <path d="M200 300c-30-6-52-20-52-38 0-12 10-20 22-20 14 0 24 8 30 22 6-14 16-22 30-22 12 0 22 8 22 20 0 18-22 32-52 38z" transform="translate(200 270) scale(.8 .7) translate(-200 -270)"/>
+              <path d="M200 264c-26-5-44-17-44-32 0-10 9-17 19-17 12 0 21 7 25 19 4-12 13-19 25-19 10 0 19 7 19 17 0 15-18 27-44 32z" transform="translate(0 -8)"/>
+              <path d="M200 226c-22-4-37-14-37-27 0-9 7-14 16-14 10 0 17 6 21 16 4-10 11-16 21-16 9 0 16 5 16 14 0 13-15 23-37 27z" transform="translate(0 -14)"/>
+              <path d="M200 192c-17-3-28-11-28-21 0-7 6-11 13-11 8 0 13 5 15 12 2-7 7-12 15-12 7 0 13 4 13 11 0 10-11 18-28 21z" transform="translate(0 -20)"/>
+              <path d="M200 156c-11-2-18-7-18-14 0-5 4-8 9-8 5 0 8 3 9 8 1-5 4-8 9-8 5 0 9 3 9 8 0 7-7 12-18 14z" transform="translate(0 -22)"/>
+            </g>
+            <path d="M200 98v196" stroke="#6e3b18" stroke-width="3.5" stroke-linecap="round" opacity=".85"/>
+            <path d="M200 296c0 6 2 10 6 14" fill="none" stroke="#6e3b18" stroke-width="3.5" stroke-linecap="round" opacity=".85"/>
+          </svg>
+          <p class="art-note">Concept illustration, drawn for this project.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="roasts" id="roasts" aria-labelledby="roasts-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Three ways to roast a bean</p>
+          <h2 id="roasts-title">Choose your roast</h2>
+          <p>Pick one and watch the notes change. Use the arrow keys to move between roasts.</p>
+        </div>
+
+        <div class="roast-widget reveal">
+          <div class="tablist" role="tablist" aria-label="Roast level">
+            <button class="tab" role="tab" id="tab-light" aria-controls="panel-light" aria-selected="true" data-roast="light" type="button">Light</button>
+            <button class="tab" role="tab" id="tab-medium" aria-controls="panel-medium" aria-selected="false" tabindex="-1" data-roast="medium" type="button">Medium</button>
+            <button class="tab" role="tab" id="tab-dark" aria-controls="panel-dark" aria-selected="false" tabindex="-1" data-roast="dark" type="button">Dark</button>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-light" aria-labelledby="tab-light" data-roast="light" tabindex="0">
+            <h3>Light roast</h3>
+            <p class="panel-intro">Bright and tea-like. We stop early so the fruit and flowers of the bean stay in the cup.</p>
+            <dl class="facts">
+              <div><dt>Origin</dt><dd>Highland washed lots, Ethiopia and Kenya</dd></div>
+              <div><dt>Tasting notes</dt><dd>Bergamot, apricot, white peach, a little honey</dd></div>
+              <div><dt>Best brewed as</dt><dd>Pour-over or filter, water just off the boil</dd></div>
+            </dl>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-medium" aria-labelledby="tab-medium" data-roast="medium" tabindex="0" hidden>
+            <h3>Medium roast</h3>
+            <p class="panel-intro">Round and sweet. Our all-day roast, with enough body for milk and enough clarity for black.</p>
+            <dl class="facts">
+              <div><dt>Origin</dt><dd>Mixed farms, Colombia and Guatemala</dd></div>
+              <div><dt>Tasting notes</dt><dd>Toffee, red apple, toasted hazelnut, cocoa nib</dd></div>
+              <div><dt>Best brewed as</dt><dd>Espresso, or a French press left for four minutes</dd></div>
+            </dl>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-dark" aria-labelledby="tab-dark" data-roast="dark" tabindex="0" hidden>
+            <h3>Dark roast</h3>
+            <p class="panel-intro">Deep and smoky, never burnt. We stop short of the oil so the sweetness survives.</p>
+            <dl class="facts">
+              <div><dt>Origin</dt><dd>Lowland lots, Brazil and Sumatra</dd></div>
+              <div><dt>Tasting notes</dt><dd>Dark chocolate, molasses, cedar, a touch of smoke</dd></div>
+              <div><dt>Best brewed as</dt><dd>Moka pot or a milk-based espresso drink</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">From farm to cup</p>
+          <h2 id="process-title">Three slow steps</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Source</h3>
+              <p>We buy a handful of lots a year, small enough that we can learn how each one behaves before it ever reaches the drum.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Roast</h3>
+              <p>Batches of a few kilos, roasted by sight, smell and sound, then cupped before anything goes on sale.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Rest</h3>
+              <p>Freshly roasted coffee needs days to settle. We hold every bag back until it tastes the way it should.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="drinks" id="drinks" aria-labelledby="drinks-title">
+      <div class="wrap drinks-grid">
+        <div class="section-head reveal">
+          <p class="eyebrow">On the bar</p>
+          <h2 id="drinks-title">What we pour</h2>
+          <p>A short list, made properly. Ask the bar what is on the filter today.</p>
+        </div>
+        <ul class="drink-list">
+          <li class="reveal"><h3>Espresso</h3><p>A short, syrupy shot of the medium roast.</p></li>
+          <li class="reveal"><h3>Flat white</h3><p>Two shots under silky, thin-textured milk.</p></li>
+          <li class="reveal"><h3>Cortado</h3><p>Equal parts espresso and warm milk, nothing extra.</p></li>
+          <li class="reveal"><h3>Pour-over</h3><p>Our light roast, brewed by hand to order.</p></li>
+          <li class="reveal"><h3>Cold brew</h3><p>Steeped overnight with the dark roast, served over ice.</p></li>
+          <li class="reveal"><h3>Hot chocolate</h3><p>Dark, thick and not too sweet.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div class="reveal">
+          <p class="eyebrow">Come and sit</p>
+          <h2 id="visit-title">Visit the café</h2>
+          <p>Kiln &amp; Crema is a concept, so there is no real door to knock on. The details below are placeholders to show how this section would work.</p>
+        </div>
+        <div class="visit-details reveal">
+          <div>
+            <h3>Hours (placeholder)</h3>
+            <dl class="hours">
+              <div><dt>Mon to Fri</dt><dd>7:00 to 16:00</dd></div>
+              <div><dt>Saturday</dt><dd>8:00 to 17:00</dd></div>
+              <div><dt>Sunday</dt><dd>8:00 to 14:00</dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3>Address (placeholder)</h3>
+            <address>
+              [Street number] [Street name]<br>
+              [City], [Postcode]
+            </address>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Kiln &amp; Crema</strong> is a fictional brand. This page is a concept project for a design portfolio, not a real business.</p>
+      <p>Design and build by [Your Name].</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
