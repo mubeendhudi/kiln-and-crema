@@ -43,9 +43,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .9rem; flex-wrap: wrap; }
 .brand { font-family: var(--serif); font-weight: 800; font-size: 1.4rem; text-decoration: none; }
 .brand span { color: var(--ember); font-style: italic; font-weight: 400; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.menu-toggle { display: none; }
 .nav-list { display: flex; gap: clamp(.9rem, 3vw, 2rem); }
 .nav-list a { text-decoration: none; font-weight: 500; padding: .35rem 0; border-bottom: 2px solid transparent; transition: border-color .2s; }
 .nav-list a:hover { border-color: var(--ember); }
+/* "Visit" stands out as the call to action in the desktop header */
+.nav-list a.nav-visit { background: var(--ember); color: var(--espresso); font-weight: 700; padding: .5rem 1.2rem; border-radius: 999px; border-bottom: 0; transition: background .2s; }
+.nav-list a.nav-visit:hover { background: #e8733b; }
 
 /* Buttons */
 .btn { display: inline-block; background: var(--ember); color: var(--espresso); font-weight: 700; text-decoration: none; padding: .95rem 1.7rem; border-radius: 999px; transition: background .2s; }
@@ -151,7 +156,7 @@ address { font-style: normal; font-family: var(--serif); font-size: 1.3rem; line
   .steam path { stroke-dashoffset: 0; opacity: 1; }
   .strip-track { animation: none; overflow-x: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .btn, .tab { transition: none; }
+  .btn, .tab, .menu-icon span { transition: none; }
 }
 
 @media (min-width: 48rem) {
@@ -171,13 +176,37 @@ address { font-style: normal; font-family: var(--serif); font-size: 1.3rem; line
   .visit-grid { grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
   .footer-inner { grid-template-columns: 1fr auto; align-items: end; gap: 2rem; }
 }
+@media (max-width: 47.99rem) {
+  .header-inner { flex-wrap: nowrap; position: relative; }
+  .menu-toggle {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; padding: 0; cursor: pointer;
+    background: transparent; color: var(--cream);
+    border: 2px solid rgba(244, 234, 216, .35); border-radius: 50%;
+  }
+  .menu-toggle:hover { border-color: var(--cream); }
+  .menu-icon { position: relative; width: 20px; height: 14px; display: block; }
+  .menu-icon span { position: absolute; left: 0; width: 100%; height: 2px; background: currentColor; border-radius: 2px; transition: transform .25s var(--ease), opacity .2s, top .25s var(--ease); }
+  .menu-icon span:nth-child(1) { top: 0; }
+  .menu-icon span:nth-child(2) { top: 6px; }
+  .menu-icon span:nth-child(3) { top: 12px; }
+  .menu-open .menu-icon span:nth-child(1) { top: 6px; transform: rotate(45deg); }
+  .menu-open .menu-icon span:nth-child(2) { opacity: 0; }
+  .menu-open .menu-icon span:nth-child(3) { top: 6px; transform: rotate(-45deg); }
+
+  .site-nav {
+    display: none; position: absolute; left: calc(-1 * var(--gutter)); right: calc(-1 * var(--gutter)); top: 100%;
+    background: var(--espresso); border-bottom: 1px solid rgba(244, 234, 216, .2);
+    padding: .5rem var(--gutter) 1.25rem;
+  }
+  .menu-open .site-nav { display: block; animation: panel-in .25s var(--ease) both; }
+  .nav-list { flex-direction: column; gap: 0; }
+  .nav-list li + li { border-top: 1px solid rgba(244, 234, 216, .12); }
+  .nav-list a { display: block; padding: .9rem 0; font-family: var(--serif); font-size: 1.6rem; font-weight: 600; border-bottom: 0; }
+  .nav-list a:hover { color: var(--ember); }
+  .nav-list a.nav-visit { background: none; color: var(--ember); padding: .9rem 0; border-radius: 0; }
+}
 @media (max-width: 30rem) {
-  .site-header { position: static; }
-  .header-inner { justify-content: center; }
-  .nav-list { gap: 1rem; }
   .panel { border-radius: 1.25rem 1.25rem 1.25rem 3rem; }
   .stamp { width: 5rem; left: 0; bottom: 1.5rem; }
 }
-
-.footer-inner a { color: var(--cream); text-underline-offset: 3px; text-decoration-color: var(--ember); }
-.footer-inner a:hover { text-decoration-thickness: 2px; }
