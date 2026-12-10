@@ -157,7 +157,8 @@ address { font-style: normal; font-family: var(--serif); font-size: 1.3rem; line
 
 @media (min-width: 48rem) {
   .hero-grid { grid-template-columns: 1.2fr 1fr; gap: 4rem; }
-  .hero-art { margin-top: 2.5rem; }
+  .hero { padding-block: clamp(2rem, 5vh, 4rem) clamp(2rem, 5vh, 4rem); }
+  .hero-art { margin-top: -1.5rem; max-width: min(29rem, calc(100vh - 13rem)); min-width: 16rem; }
   .hero-art-frame { transform: rotate(4deg); }
   .panel-bean { display: block; }
   .facts { grid-template-columns: repeat(3, 1fr); }
