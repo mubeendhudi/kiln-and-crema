@@ -48,9 +48,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nav-list { display: flex; gap: clamp(.9rem, 3vw, 2rem); }
 .nav-list a { text-decoration: none; font-weight: 500; padding: .35rem 0; border-bottom: 2px solid transparent; transition: border-color .2s; }
 .nav-list a:hover { border-color: var(--ember); }
-/* "Visit" stands out as the call to action in the desktop header */
-.nav-list a.nav-visit { background: var(--ember); color: var(--espresso); font-weight: 700; padding: .5rem 1.2rem; border-radius: 999px; border-bottom: 0; transition: background .2s; }
-.nav-list a.nav-visit:hover { background: #e8733b; }
+/* "Visit" is highlighted by color only (ember on espresso passes AA contrast) */
+.nav-list a.nav-visit { color: var(--ember); font-weight: 700; }
 
 /* Buttons */
 .btn { display: inline-block; background: var(--ember); color: var(--espresso); font-weight: 700; text-decoration: none; padding: .95rem 1.7rem; border-radius: 999px; transition: background .2s; }
@@ -204,7 +203,6 @@ address { font-style: normal; font-family: var(--serif); font-size: 1.3rem; line
   .nav-list li + li { border-top: 1px solid rgba(244, 234, 216, .12); }
   .nav-list a { display: block; padding: .9rem 0; font-family: var(--serif); font-size: 1.6rem; font-weight: 600; border-bottom: 0; }
   .nav-list a:hover { color: var(--ember); }
-  .nav-list a.nav-visit { background: none; color: var(--ember); padding: .9rem 0; border-radius: 0; }
 }
 @media (max-width: 30rem) {
   .panel { border-radius: 1.25rem 1.25rem 1.25rem 3rem; }
