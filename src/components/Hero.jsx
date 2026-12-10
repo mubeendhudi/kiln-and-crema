@@ -34,7 +34,6 @@ export default function Hero() {
             <circle cx="60" cy="60" r="16" fill="#1f1510" />
             <circle cx="60" cy="60" r="6" fill="#d9622b" />
           </svg>
-          <p className="art-note">Concept illustration, drawn for this project.</p>
         </div>
       </div>
     </section>
